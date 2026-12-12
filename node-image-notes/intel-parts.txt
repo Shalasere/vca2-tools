@@ -1,0 +1,10 @@
+Disk /dev/loop0: 24 GiB, 25769803776 bytes, 50331648 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: D2BD1975-D7BE-440D-9689-82959A3B9FDA
+
+Device        Start      End  Sectors  Size Type
+/dev/loop0p1   2048   206847   204800  100M EFI System
+/dev/loop0p2 206848 50331614 50124767 23.9G Linux filesystem
